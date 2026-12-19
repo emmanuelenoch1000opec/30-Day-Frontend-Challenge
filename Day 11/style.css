@@ -1,0 +1,125 @@
+/* GENERAL STYLING */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F4F7FB;
+    color: #222222;
+}
+
+
+/* HEADER */
+
+.header {
+    background-color: #173653;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+
+/* CASCADE EXAMPLE */
+
+.intro {
+    color: green;
+}
+
+.intro {
+    color: blue;
+}
+
+
+/* SPECIFICITY EXAMPLES */
+
+h1 {
+    color: blue;
+}
+
+.heading {
+    color: green;
+}
+
+#title {
+    color: red;
+}
+
+/* Equal specificity: later rule wins */
+
+.heading {
+    color: purple;
+}
+
+
+/* COMBINED SELECTORS */
+
+.container h2 {
+    color: teal;
+}
+
+#main .heading {
+    color: orange;
+}
+
+
+/* PARAGRAPH SPECIFICITY */
+
+p {
+    color: black;
+}
+
+.description {
+    color: brown;
+}
+
+.section .description {
+    color: darkgreen;
+}
+
+
+/* CLASS SELECTORS */
+
+.text {
+    color: navy;
+}
+
+.highlight {
+    color: crimson;
+    font-weight: bold;
+}
+
+
+/* INHERITANCE */
+
+.parent {
+    color: blue;
+    font-family: Georgia, serif;
+    text-align: center;
+
+    background-color: lightgray;
+    border: 2px solid black;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.child {
+    color: red;
+}
+
+
+/* IMPORTANT */
+
+.important-text {
+    color: purple !important;
+    font-size: 18px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background-color: #173653;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 11 - CSS Fundamentals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 id="title" class="heading">
+            Learning CSS
+        </h1>
+
+        <p class="intro">
+            Understanding Cascade, Inheritance and Specificity.
+        </p>
+    </header>
+
+    <main id="main" class="container">
+
+        <section class="section">
+            <h2 class="heading">CSS Cascade</h2>
+            <p class="description">
+                The cascade determines which CSS declaration
+                is applied when multiple rules compete.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2 class="heading">CSS Specificity</h2>
+            <p class="text">
+                Specificity determines which selector has
+                higher priority.
+            </p>
+
+            <p class="highlight">
+                ID selectors are more specific than
+                class and element selectors.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>CSS Inheritance</h2>
+            <p>
+                Some properties pass from parent elements
+                to their children.
+            </p>
+
+            <div class="parent">
+                <h3>Parent Element</h3>
+
+                <p>First child element.</p>
+
+                <p class="child">
+                    Second child with its own colour.
+                </p>
+
+                <p>Third child element.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Inline CSS</h2>
+
+            <p style="color: orange;">
+                This paragraph uses inline CSS.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Important Rule</h2>
+
+            <p class="important-text">
+                This paragraph demonstrates !important.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Day 11 CSS Practice</p>
+        <p>Learning by doing.</p>
+    </footer>
+
+</body>
+</html>

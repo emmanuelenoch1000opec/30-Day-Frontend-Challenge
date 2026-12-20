@@ -1,0 +1,221 @@
+/* ==================================
+   1. COLOURS
+================================== */
+
+body {
+    background-color: #F4F7FB;
+    color: #1A1A1A;
+}
+
+/* Using HEX */
+.header {
+    background-color: #173653;
+    color: #FFFFFF;
+}
+
+/* Using RGB */
+.button {
+    background-color: rgb(45, 140, 186);
+}
+
+/* Using HSL */
+.card {
+    border-top: 4px solid hsl(208, 57%, 21%);
+}
+
+.hero-image h2, p {color: #173653;}
+
+/* ==================================
+   2. FONTS
+================================== */
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+}
+.card {font-family:fantasy;}
+
+.Cur {font-family: cursive;}
+
+.Fan {font-family:fantasy;}
+
+
+.hero-image {font-weight: bold;}
+.web {color: red;}
+
+/* ==================================
+   3. TEXT PROPERTIES
+================================== */
+
+.header h1 {
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+}
+
+.header p {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.about p {
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.card h3 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.card p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* ==================================
+   4. GENERAL LAYOUT
+================================== */
+
+body {
+    margin: 0;
+    padding: 25px;
+}
+
+.header {
+    padding: 60px 20px;
+}
+
+.about {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.features {
+    padding: 40px 20px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    padding: 20px;
+    width: 220px;
+    max-width: 250;
+    flex: 1 1 200px;
+    border-radius: 10px;
+}
+.navbar {
+    background-color:none;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: burlywood;
+    background-color: #173653;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bolder;
+    margin-top: 15px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    background-color: #173653;
+    color: burlywood;
+}
+
+.navbars a.button {
+    background-color: green;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 5px;}
+
+.navbars {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+
+/* ==================================
+   5. BACKGROUNDS
+================================== */
+
+.hero-image {
+    background-image: url("../images/hero.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #173653;
+
+    color: #FFFFFF;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero-images {
+    background-image: url("../images/heros.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 100px 20px;
+    color: white;
+    text-align: center;
+}
+
+
+/* ==================================
+   6. BUTTON
+================================== */
+
+.button {
+    display: inline-block;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.button:hover {
+    background-color: #173653;
+}
+
+
+/* ==================================
+   7. FOOTER
+================================== */
+
+.footer {
+    background-color: #173653;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 25px;
+}
+.footer p {color: white;
+           margin: 5px 0;}

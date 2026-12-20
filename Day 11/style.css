@@ -5,7 +5,7 @@ body {
     font-family: Arial, sans-serif;
     background-color: #F4F7FB;
     color: #222222;
-}
+    padding: 20px; }
 
 
 /* HEADER */
@@ -14,112 +14,74 @@ body {
     background-color: #173653;
     color: white;
     padding: 25px;
-    text-align: center;
-}
+    text-align: center;}
 
 
 /* CASCADE EXAMPLE */
 
 .intro {
-    color: green;
-}
+    color: green;}
 
 .intro {
-    color: blue;
-}
+    color: blue;}
 
 
 /* SPECIFICITY EXAMPLES */
 
-h1 {
-    color: blue;
-}
+h1 {color: blue;}
 
-.heading {
-    color: green;
-}
+.heading {color: green;}
 
-#title {
-    color: red;
-}
+#title {color: red;}
 
 /* Equal specificity: later rule wins */
 
-.heading {
-    color: purple;
-}
+.heading {color: purple;}
 
 
 /* COMBINED SELECTORS */
 
-.container h2 {
-    color: teal;
-}
+.container h2 {color: teal;}
 
-#main .heading {
-    color: orange;
-}
-
+#main .heading {color: orange;}
 
 /* PARAGRAPH SPECIFICITY */
 
-p {
-    color: black;
-}
+p {color: black;}
 
-.description {
-    color: brown;
-}
+.description {color: brown;}
 
-.section .description {
-    color: darkgreen;
-}
-
+.section .description {color: darkgreen;}
 
 /* CLASS SELECTORS */
 
-.text {
-    color: navy;
-}
+.text {color: navy;}
 
-.highlight {
-    color: crimson;
-    font-weight: bold;
-}
-
+.highlight {color: crimson;
+    font-weight: bold;}
 
 /* INHERITANCE */
 
-.parent {
-    color: blue;
-    font-family: Georgia, serif;
-    text-align: center;
+.parent {color: blue;
+         font-family: Georgia, serif;
+         text-align: center;
+         background-color: lightgray;
+         border: 2px solid black;
+         padding: 20px;
+         margin-top: 15px;}
 
-    background-color: lightgray;
-    border: 2px solid black;
-    padding: 20px;
-    margin-top: 15px;
-}
-
-.child {
-    color: red;
-}
-
+.child {color: red;}
 
 /* IMPORTANT */
 
-.important-text {
-    color: purple !important;
-    font-size: 18px;
-}
+.important-text {color: purple !important;
+                 font-size: 18px;}
 
 
 /* FOOTER */
 
-.footer {
-    background-color: #173653;
-    color: white;
-    text-align: center;
-    padding: 15px;
-    margin-top: 25px;
-}
+.footer {background-color: #173653;
+         color: white;
+         text-align: center;
+         padding: 15px;
+         margin-top: 25px;}

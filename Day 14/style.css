@@ -1,0 +1,78 @@
+* {box-sizing: border-box;}
+
+body {margin: 0;
+      font-family: Arial, sans-serif;}
+
+.navbar {position: sticky;
+         top: 0;
+         z-index: 100;
+         background-color: #0b2a6b; 
+         color: white;
+         padding: 15px;}
+
+.navbar nav {display: flex;
+             gap: 20px;}
+
+.navbar a {color: white;
+           text-decoration: none;}
+
+section {padding: 40px 20px;
+         min-height: 300px;}
+
+/* Relative positioning */
+
+.practice-box {width: 150px;
+               padding: 20px;
+               background-color: lightblue;
+               position: relative;
+               top: 20px;
+               left: 30px;}
+
+/* Absolute positioning */
+
+.card {position: relative;
+       width: 280px;
+       padding: 30px;
+       background-color: lightblue;
+       border-radius: 10px;}
+
+.badge {position: absolute;
+        top: 10px;
+        right: 10px;
+        background-color: red;
+        color: white;
+        padding: 5px 10px;}
+
+/* Z-index practice */
+
+.overlap {position: relative;
+          height: 180px;}
+
+.blue-box,
+.red-box {position: absolute;
+          width: 150px;
+          height: 100px;
+          padding: 15px;}
+
+.blue-box {background-color: blue;
+           color: white;
+           top: 10px;
+           left: 10px;
+           z-index: 1;}
+
+.red-box {background-color: red;
+          color: white;
+          top: 40px;
+          left: 60px;
+          z-index: 2;}
+
+/* Fixed back-to-top */
+
+.back-to-top {position: fixed;
+              bottom: 20px;
+              right: 20px;
+              background-color: navy;
+              color: white;
+              padding: 12px;
+              border-radius: 5px;
+              text-decoration: none;}

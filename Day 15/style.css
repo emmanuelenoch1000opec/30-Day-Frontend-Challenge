@@ -1,0 +1,68 @@
+* {box-sizing: border-box;}
+
+body {margin: 0;
+      font-family: Arial, sans-serif;}
+
+/* Navigation bar */
+
+.navbar {display: flex;
+         justify-content: space-between;
+         align-items: center;
+         background-color: navy;
+         color: white;
+         padding: 20px;
+         flex-wrap: wrap;}
+
+.navbar ul {display: flex;
+            gap: 20px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            flex-wrap: wrap;}
+
+.navbar a {color: white;
+           text-decoration: none;}
+
+/* Four coloured boxes */
+
+.practice {padding: 20px;}
+
+.box-container {display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 15px;
+                flex-wrap: wrap;
+                background-color: lightgray;
+                padding: 20px;}
+
+.box {padding: 25px;
+      color: white;}
+
+.one {background-color: blue;}
+
+.two {background-color: red;}
+
+.three {background-color: green;}
+
+.four {background-color: purple;}
+
+/* Centre heading horizontally and vertically */
+
+.heading-section {display: flex;
+                  justify-content: center;
+                  align-items: center;
+                  min-height: 60vh;
+                  background-color: lightblue;
+                  text-align: center;}
+
+/* Three service cards */
+
+.services {display: flex;
+           flex-wrap: wrap;
+           gap: 20px;
+           padding: 20px;}
+
+.service-card {flex: 1 1 250px;
+               background-color: #e5edf5;
+               padding: 25px;
+               border-radius: 10px;}

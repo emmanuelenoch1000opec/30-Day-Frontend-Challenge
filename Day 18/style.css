@@ -1,0 +1,182 @@
+/* 1. CSS VARIABLES */
+:root {
+    --primary: #173653;
+    --accent: #f4a340;
+    --text: #173653;
+    --bg: lightblue;
+    --surface: #ffffff;
+    --footer-text: #000000;
+    --font-main: Arial, sans-serif;
+}
+
+/* 2. GENERAL PAGE STYLING */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg);
+    font-family: var(--font-main);
+    margin: 0;
+    padding: 20px;
+    color: var(--text);
+}
+
+/* 3. GROUP SELECTOR */
+h1, h2, h3 {
+    color: var(--primary);
+}
+
+/* 4. ID SELECTOR */
+#main-title {
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/* 5. HEADER */
+.cv-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-image {
+    width: 200px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+}
+
+/* 6. PROFILE IMAGE */
+.profile-image {
+    width: 300px;
+    max-width: 100%;
+    border-radius: 50%;
+}
+
+/* 7. NAVIGATION */
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--primary);
+    margin: 10px;
+    padding: 8px 12px;
+    border-radius: 6px;
+
+    transition: background-color 0.3s ease, 
+                color 0.3s ease,
+                transform 0.3s ease;
+}
+
+/* HOVER EFFECT */
+nav a:hover {
+    background-color: var(--primary);
+    color: var(--surface);
+    transform: translateY(-2px);
+}
+
+/* KEYBOARD FOCUS */
+nav a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* ACTIVE EFFECT */
+nav a:active {
+    transform: translateY(1px);
+}
+
+/* NAVIGATION LIST */
+nav ul {
+    list-style-position: inside;
+    padding-left: 0;
+    margin: 0;
+    text-align: left;
+}
+
+/* 8. MAIN CONTENT */
+.cv-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* 9. CV CARDS */
+.card {
+    margin-bottom: 30px;
+    color: var(--text);
+    background-color: var(--surface);
+    padding: 20px;
+    border-radius: 10px;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* CARD HOVER EFFECT */
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.2);
+}
+
+/* 10. SECTION HEADINGS */
+.section-heading {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-heading span {
+    display: inline-block;
+    border: 2px solid var(--primary);
+    border-radius: 10px;
+    padding: 8px 14px;
+    color: var(--surface);
+    background-color: var(--primary);
+}
+
+.section-heading::after {
+    content: "";
+    flex: 10;
+    border-top: 2px solid var(--primary);
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* 11. OTHER LINKS */
+.cv-container a,
+.back-to-top {
+    color: var(--primary);
+}
+
+.cv-container a:focus-visible,
+.back-to-top:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* 12. FOOTER */
+.cv-footer {
+    text-align: center;
+    margin-top: 30px;
+    color: var(--footer-text);
+}
+
+/* 13. MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .profile-image {
+        width: 220px;
+    }
+}

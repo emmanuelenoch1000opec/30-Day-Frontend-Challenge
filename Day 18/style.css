@@ -16,39 +16,41 @@ body {background-color: var(--bg);
       padding: 20px;
       color: var(--text);}
 
-/* 3. GROUP SELECTOR */
+/* 3. HEADINGS */
 h1, h2, h3 {color: var(--primary);}
 
-/* 4. ID SELECTOR */
-#main-title {text-transform: uppercase;
-             text-align: center;}
+/* 4. HEADER */
+.header {text-align: center;
+         margin-bottom: 25px;}
 
-/* 5. HEADER */
-.cv-header {text-align: center;
-            margin-bottom: 30px;}
+.header h1 {text-transform: uppercase;
+            margin-bottom: 10px;}
 
-.profile-image {width: 200px;
-                height: 350px;
+.header p {margin-bottom: 15px;}
+
+/* 5. PROFILE IMAGE */
+.profile-image {width: 220px;
+                max-width: 100%;
+                height: 250px;
                 object-fit: cover;
                 border-radius: 50%;
                 display: block;
                 margin: 20px auto;}
 
-/* 6. PROFILE IMAGE */
-.profile-image {width: 300px;
-                max-width: 100%;
-                border-radius: 50%;}
+/* 6. NAVIGATION */
+.navbar {text-align: center;
+         margin-bottom: 30px;}
 
-/* 7. NAVIGATION */
 nav a {display: inline-block;
        text-decoration: none;
        color: var(--primary);
        margin: 10px;
        padding: 8px 12px;
        border-radius: 6px;
-       
-       transition: background-color 0.3s ease, 
-       color 0.3s ease, transform 0.3s ease;}
+
+       transition: background-color 0.3s ease,
+       color 0.3s ease,
+       transform 0.3s ease;}
 
 /* HOVER EFFECT */
 nav a:hover {background-color: var(--primary);
@@ -62,22 +64,57 @@ nav a:focus-visible {outline: 3px solid var(--accent);
 /* ACTIVE EFFECT */
 nav a:active {transform: translateY(1px);}
 
-/* NAVIGATION LIST */
-nav ul {list-style-position: inside;
-        padding-left: 0;
-        margin: 0;
-        text-align: left;}
+/* 7. MAIN CONTENT */
+main {max-width: 850px;
+      margin: auto;}
 
-/* 8. MAIN CONTENT */
-.cv-container {max-width: 850px;
-               margin: auto;}
-
-/* 9. CV CARDS */
-.card {margin-bottom: 30px;
-       color: var(--text);
-       background-color: var(--surface); padding: 20px; 
+/* 8. HERO SECTION */
+.hero {background-color: var(--surface);
+       padding: 30px 20px;
        border-radius: 10px;
-       
+       text-align: center;
+       margin-bottom: 25px;}
+
+.hero h2 {margin-top: 0;}
+
+.hero p {line-height: 1.6;}
+
+/* 9. BUTTONS */
+.btn {display: inline-block;
+      background-color: var(--primary);
+      color: var(--surface);
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      margin-top: 10px;
+
+      transition: background-color 0.3s ease,
+      transform 0.3s ease;}
+
+.btn:hover {background-color: #244f75;
+            transform: translateY(-3px);}
+
+/* 10. GENERAL SECTIONS */
+.section {background-color: var(--surface);
+          padding: 25px;
+          border-radius: 10px;
+          margin-bottom: 25px;}
+
+.section p {line-height: 1.6;}
+
+/* 11. SKILLS CARDS */
+.cards {display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        margin-top: 20px;}
+
+.card {background-color: #f4f4f4;
+       margin-bottom: 0;
+       color: var(--text);
+       padding: 20px;
+       border-radius: 10px;
+       text-align: center;
+
        transition: transform 0.3s ease,
        box-shadow 0.3s ease;}
 
@@ -85,41 +122,24 @@ nav ul {list-style-position: inside;
 .card:hover {transform: translateY(-4px);
              box-shadow: 0 10px 22px rgba(0, 0, 0, 0.2);}
 
-/* 10. SECTION HEADINGS */
-.section-heading {display: flex;
-                  align-items: center;
-                  margin-bottom: 20px;}
+/* 12. CONTACT SECTION */
+.contact {text-align: center;}
 
-.section-heading span {display: inline-block;
-                       border: 2px solid var(--primary);
-                       border-radius: 10px;
-                       padding: 8px 14px;
-                       color: var(--surface);
-                       background-color: var(--primary);}
+/* 13. FOOTER */
+footer {text-align: center;
+        margin-top: 30px;
+        padding: 15px;
+        color: var(--footer-text);}
 
-.section-heading::after {content: "";
-                         flex: 10;
-                         border-top: 2px solid var(--primary);
-                         margin-left: 0;
-                         margin-right: 0;}
-
-/* 11. OTHER LINKS */
-.cv-container a,
-.back-to-top {color: var(--primary);}
-
-.cv-container a:focus-visible,
-.back-to-top:focus-visible {outline: 3px solid var(--accent);
-                            outline-offset: 3px;}
-
-/* 12. FOOTER */
-.cv-footer {text-align: center;
-            margin-top: 30px;
-            color: var(--footer-text);}
-
-/* 13. MOBILE RESPONSIVENESS */
+/* 14. MOBILE RESPONSIVENESS */
 @media (max-width: 600px)
-{body {padding: 12px;} 
- .card {padding: 15px;}
- 
+{body {padding: 12px;}
+
+ .profile-image {width: 200px;
+                 height: 230px;}
+
  nav a {margin: 5px;}
- .profile-image {width: 220px;}}
+
+ .cards {grid-template-columns: 1fr;}
+
+ .hero, .section {padding: 18px;}}
